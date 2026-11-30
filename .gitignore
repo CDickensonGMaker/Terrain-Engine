@@ -16,3 +16,10 @@ mono_crash.*.json
 .dolt/
 *.db
 .beads-credential-key
+
+# Editor cache, local tooling and third-party textures of unknown licence (kept locally, not published)
+.beads/
+.claude/settings.json
+vegetation/textures/*_apg_*
+vegetation/textures/CocosNucifera_*
+vegetation/textures/texture paint.psd

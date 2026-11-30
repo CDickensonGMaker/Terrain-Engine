@@ -1,6 +1,6 @@
 # Terrain Engine
 
-A standalone Godot 4.5+ terrain generation testing lab for developing Vietnam-style terrain systems at **Steel Division 2 scale (3km x 3km maps)**. Features chunked streaming, procedural generation, and support for hundreds of RTS units.
+A standalone Godot 4.7 terrain generation testing lab for developing Vietnam-style terrain systems at **Steel Division 2 scale (3km x 3km maps)**. Features chunked streaming, procedural generation, and support for hundreds of RTS units.
 
 ## Map Scale
 - **Map Size**: 3074m x 3074m (configurable)
