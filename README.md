@@ -1,6 +1,6 @@
 # Terrain Engine
 
-This is the earlier standalone terrain lab. The engine has since been reworked several times, and the current version is built into my games *Broken Provinces: Dark Shadows* and *Tour of Hell*, where it builds playable maps from real-world elevation (height map) data. This repository keeps the lab as it was in May 2026.
+This is the earlier standalone terrain lab. It has been reworked several times since: the current version builds playable maps from real-world elevation data in Tour of Hell, and Broken Provinces: Dark Shadows uses its procedural terrain for battle maps. This repository keeps the lab as it was in May 2026.
 
 The lab is built in Godot 4.7 and GDScript. It generates large outdoor maps for a Vietnam War strategy game: chunked heightmaps, erosion-carved valleys, rivers and lakes, jungle vegetation, and terrain that units can clear, dig and blow craters into.
 
